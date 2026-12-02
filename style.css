@@ -1,0 +1,71 @@
+/* پایهٔ صفحه و رنگ‌های رابط */
+:root {
+  font-family: Tahoma, Arial, sans-serif;
+  color: #162d46;
+  background: #edf4fa;
+  line-height: 1.65;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+.page { width: min(1120px, 100% - 32px); margin: 36px auto; }
+h1 { margin: 0 0 20px; font-size: clamp(1.75rem, 5vw, 2.5rem); }
+h2 { font-size: 1.1rem; }
+h3 { font-size: 0.94rem; }
+p { margin: 0; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: wait; opacity: 0.65; }
+:focus-visible { outline: 3px solid #1977b5; outline-offset: 3px; }
+
+/* فرم، پیام‌ها و دکمه‌های انتخاب شهر */
+label { display: block; font-weight: bold; margin-bottom: 6px; }
+.search-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+input, button { border-radius: 10px; padding: 9px 13px; }
+input { width: 100%; color: inherit; border: 1px solid #9aafc3; }
+button { color: #16344d; background: white; border: 1px solid #aebfd0; }
+button:not(:disabled):hover { filter: brightness(0.94); }
+#search-button { color: white; background: #145582; border-color: #145582; }
+#message { margin-top: 12px; padding: 9px 13px; border-radius: 10px; background: #dceaf6; }
+#message.error { color: #7d2428; background: #fbe4e4; }
+#recent-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+#city-list { padding: 0; list-style: none; display: grid; gap: 6px; }
+#city-list button { width: 100%; text-align: start; overflow-wrap: anywhere; }
+
+/* کارت هوای فعلی و پس‌زمینه‌های روز و شب */
+#weather { margin-top: 22px; }
+#current-card {
+  padding: clamp(16px, 4vw, 32px);
+  border-radius: 18px;
+  color: white;
+  background: linear-gradient(125deg, #155482, #28779d);
+  overflow-wrap: anywhere;
+}
+#current-card.night { background: linear-gradient(125deg, #162240, #343865); }
+.card-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.card-heading h2 { margin: 0; }
+#place { font-size: 1.3rem; font-weight: bold; margin-top: 12px; }
+.reading { display: flex; align-items: center; gap: 12px; font-size: 2rem; }
+.temperature { font-size: clamp(2.2rem, 7vw, 3.6rem); font-weight: bold; }
+dl, dd { margin: 0; }
+.metrics { display: flex; flex-wrap: wrap; gap: 12px 26px; margin-top: 18px; }
+.metrics dt { color: #edf7ff; }
+.metrics dd { font-weight: bold; }
+#cache-note { margin-top: 16px; }
+#cache-note.stale { color: #fff1b7; }
+
+/* هفت کارت در یک ردیف و چیدمان عمودی زیر ۶۰۰ پیکسل */
+#forecast { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
+.day { padding: 9px 5px 12px; border-radius: 12px; background: #fff; text-align: center; overflow-wrap: anywhere; }
+.weekday { margin: 0; }
+.day-icon { display: block; font-size: 1.6rem; margin: 4px 0; }
+.day dt { color: #435b72; font-size: 0.8rem; }
+.day dd { font-weight: bold; }
+.day dl div + div { margin-top: 5px; }
+@media (width < 600px) {
+  .page { margin-block: 20px; }
+  #forecast { grid-template-columns: minmax(0, 1fr); }
+  .day { padding: 12px; }
+  .day dl { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 8px 20px; }
+  .day dl div + div { margin-top: 0; }
+}
