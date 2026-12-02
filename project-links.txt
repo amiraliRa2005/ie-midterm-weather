@@ -1,0 +1,2 @@
+Repository: https://github.com/amiraliRa2005/ie-midterm-weather
+Website: https://amiralira2005.github.io/ie-midterm-weather/
