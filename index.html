@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>هوای شهر من</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <h1>هوای شهر من</h1>
+    <form id="search-form">
+      <label for="city">نام شهر</label>
+      <div class="search-row">
+        <input id="city" type="text" dir="auto" placeholder="مثلاً تبریز یا Tabriz">
+        <button id="search-button" type="submit">جستجو</button>
+      </div>
+    </form>
+    <p id="message" role="status" hidden></p>
+
+    <section id="recent" aria-labelledby="recent-title" hidden>
+      <h2 id="recent-title">شهرهای اخیر</h2>
+      <div id="recent-buttons"></div>
+    </section>
+
+    <section id="results" aria-labelledby="results-title" hidden>
+      <h2 id="results-title" tabindex="-1">انتخاب شهر</h2>
+      <ul id="city-list"></ul>
+    </section>
+
+    <section id="weather" aria-labelledby="current-title" hidden>
+      <article id="current-card">
+        <div class="card-heading">
+          <h2 id="current-title">هوای فعلی</h2>
+          <button id="unit-button" type="button"></button>
+        </div>
+        <p id="place"></p>
+        <div class="reading">
+          <span id="current-icon" aria-hidden="true"></span>
+          <bdi id="temperature" class="temperature"></bdi>
+        </div>
+        <p id="condition"></p>
+        <dl class="metrics">
+          <div><dt>دمای احساسی</dt><dd><bdi id="apparent"></bdi></dd></div>
+          <div><dt>رطوبت</dt><dd><bdi id="humidity"></bdi></dd></div>
+          <div><dt>سرعت باد</dt><dd><bdi id="wind"></bdi></dd></div>
+        </dl>
+        <p id="cache-note" hidden></p>
+      </article>
+      <section aria-labelledby="forecast-title">
+        <h2 id="forecast-title">پیش‌بینی هفت روز</h2>
+        <div id="forecast"></div>
+      </section>
+    </section>
+  </main>
+
+  <template id="day-template">
+    <article class="day">
+      <h3 class="weekday"></h3>
+      <span class="day-icon" role="img"></span>
+      <dl>
+        <div><dt>بیشینه</dt><dd><bdi class="maximum"></bdi></dd></div>
+        <div><dt>کمینه</dt><dd><bdi class="minimum"></bdi></dd></div>
+        <div><dt>احتمال بارش</dt><dd><bdi class="rain"></bdi></dd></div>
+      </dl>
+    </article>
+  </template>
+</body>
+</html>
