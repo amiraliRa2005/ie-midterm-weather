@@ -1,6 +1,9 @@
+/* قلم فارسی از Google Fonts؛ مطابق مجوز صورت‌مسئله */
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap");
+
 /* پایهٔ صفحه و رنگ‌های رابط */
 :root {
-  font-family: Tahoma, Arial, sans-serif;
+  font-family: "Vazirmatn", Tahoma, Arial, sans-serif;
   color: #162d46;
   background: #edf4fa;
   line-height: 1.65;
