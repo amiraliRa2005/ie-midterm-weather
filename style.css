@@ -87,3 +87,7 @@ dl, dd { margin: 0; }
   .day dl { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 8px 20px; }
   .day dl div + div { margin-top: 0; }
 }
+
+/* منبع داده با پیوند مستقیم، در گوشهٔ پایین محتوای صفحه */
+.source-credit { margin-top: 24px; font-size: 0.8rem; color: #566344; text-align: left; }
+.source-credit a { color: #435e15; text-underline-offset: 3px; }
