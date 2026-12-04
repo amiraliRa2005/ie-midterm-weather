@@ -62,7 +62,8 @@ button:not(:disabled):hover { filter: brightness(0.94); }
 }
 #day-night-icon { font-size: 1.15rem; line-height: 1; }
 #current-card.night #day-night-badge { background: #e4e9fc; color: #26345b; }
-#place { font-size: 1.3rem; font-weight: bold; margin-top: 12px; }
+#place { font-size: 1.3rem; font-weight: bold; margin-top: 12px; direction: rtl; unicode-bidi: plaintext; }
+#recent-buttons button, #city-list button { direction: rtl; unicode-bidi: plaintext; }
 .reading { display: flex; align-items: center; gap: 12px; font-size: 2rem; }
 .temperature { font-size: clamp(2.2rem, 7vw, 3.6rem); font-weight: bold; }
 dl, dd { margin: 0; }
@@ -91,3 +92,7 @@ dl, dd { margin: 0; }
 /* منبع داده با پیوند مستقیم، در گوشهٔ پایین محتوای صفحه */
 .source-credit { margin-top: 24px; font-size: 0.8rem; color: #566344; text-align: left; }
 .source-credit a { color: #435e15; text-underline-offset: 3px; }
+
+/* راهنمای فارسی از راست؛ جهت نام تایپ‌شده همچنان به زبان ورودی وابسته است */
+#city { text-align: right; }
+#city:placeholder-shown { direction: rtl; }
