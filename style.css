@@ -4,8 +4,8 @@
 /* پایهٔ صفحه و رنگ‌های رابط */
 :root {
   font-family: "Vazirmatn", Tahoma, Arial, sans-serif;
-  color: #162d46;
-  background: #edf4fa;
+  color: #28351b;
+  background: #f3f5ec;
   line-height: 1.65;
 }
 * { box-sizing: border-box; }
@@ -19,17 +19,17 @@ p { margin: 0; }
 button, input { font: inherit; }
 button { cursor: pointer; }
 button:disabled { cursor: wait; opacity: 0.65; }
-:focus-visible { outline: 3px solid #1977b5; outline-offset: 3px; }
+:focus-visible { outline: 3px solid #6a862f; outline-offset: 3px; }
 
 /* فرم، پیام‌ها و دکمه‌های انتخاب شهر */
 label { display: block; font-weight: bold; margin-bottom: 6px; }
 .search-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
 input, button { border-radius: 10px; padding: 9px 13px; }
-input { width: 100%; color: inherit; border: 1px solid #9aafc3; }
-button { color: #16344d; background: white; border: 1px solid #aebfd0; }
+input { width: 100%; color: inherit; border: 1px solid #a8b68e; }
+button { color: #354a18; background: white; border: 1px solid #b8c5a1; }
 button:not(:disabled):hover { filter: brightness(0.94); }
-#search-button { color: white; background: #145582; border-color: #145582; }
-#message { margin-top: 12px; padding: 9px 13px; border-radius: 10px; background: #dceaf6; }
+#search-button { color: white; background: #435e15; border-color: #435e15; }
+#message { margin-top: 12px; padding: 9px 13px; border-radius: 10px; background: #e4ecd5; }
 #message.error { color: #7d2428; background: #fbe4e4; }
 #recent-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
 #city-list { padding: 0; list-style: none; display: grid; gap: 6px; }
@@ -41,10 +41,10 @@ button:not(:disabled):hover { filter: brightness(0.94); }
   padding: clamp(16px, 4vw, 32px);
   border-radius: 18px;
   color: white;
-  background: linear-gradient(125deg, #155482, #28779d);
+  background: linear-gradient(125deg, #435e15, #5b7627);
   overflow-wrap: anywhere;
 }
-#current-card.night { background: linear-gradient(125deg, #162240, #343865); }
+#current-card.night { background: linear-gradient(125deg, #18230b, #2c3b14); }
 .card-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .card-heading h2 { margin: 0; }
 #place { font-size: 1.3rem; font-weight: bold; margin-top: 12px; }
@@ -52,7 +52,7 @@ button:not(:disabled):hover { filter: brightness(0.94); }
 .temperature { font-size: clamp(2.2rem, 7vw, 3.6rem); font-weight: bold; }
 dl, dd { margin: 0; }
 .metrics { display: flex; flex-wrap: wrap; gap: 12px 26px; margin-top: 18px; }
-.metrics dt { color: #edf7ff; }
+.metrics dt { color: #f0f5e5; }
 .metrics dd { font-weight: bold; }
 #cache-note { margin-top: 16px; }
 #cache-note.stale { color: #fff1b7; }
@@ -62,7 +62,7 @@ dl, dd { margin: 0; }
 .day { padding: 9px 5px 12px; border-radius: 12px; background: #fff; text-align: center; overflow-wrap: anywhere; }
 .weekday { margin: 0; }
 .day-icon { display: block; font-size: 1.6rem; margin: 4px 0; }
-.day dt { color: #435b72; font-size: 0.8rem; }
+.day dt { color: #566344; font-size: 0.8rem; }
 .day dd { font-weight: bold; }
 .day dl div + div { margin-top: 5px; }
 @media (width < 600px) {
