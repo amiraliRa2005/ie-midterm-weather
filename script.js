@@ -212,7 +212,7 @@ function renderWeather() {
   document.getElementById("current-card").classList.toggle("night", isNight);
   // Identify local day or night explicitly, independently of the weather condition.
   document.getElementById("day-night-icon").textContent = isNight ? "🌙" : "☀️";
-  document.getElementById("day-night-label").textContent = isNight ? "شب در این شهر" : "روز در این شهر";
+  document.getElementById("day-night-label").textContent = isNight ? "شب" : "روز";
   document.getElementById("place").textContent = cityLabel(city, false);
   document.getElementById("current-icon").textContent = icon;
   document.getElementById("condition").textContent = description;
