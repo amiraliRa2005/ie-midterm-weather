@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>هوای شهر من</title>
-  <link rel="stylesheet" href="style.css?v=olive-1">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=day-night-1">
+  <script src="script.js?v=day-night-1" defer></script>
 </head>
 <body>
   <main class="page">
@@ -32,7 +32,13 @@
     <section id="weather" aria-labelledby="current-title" hidden>
       <article id="current-card">
         <div class="card-heading">
-          <h2 id="current-title">هوای فعلی</h2>
+          <div class="current-heading">
+            <h2 id="current-title">هوای فعلی</h2>
+            <span id="day-night-badge">
+              <span id="day-night-icon" aria-hidden="true"></span>
+              <span id="day-night-label"></span>
+            </span>
+          </div>
           <button id="unit-button" type="button"></button>
         </div>
         <p id="place"></p>
